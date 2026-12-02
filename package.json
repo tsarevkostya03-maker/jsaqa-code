@@ -1,0 +1,22 @@
+{
+  "name": "jsaqa_3_3",
+  "version": "1.0.0",
+  "description": "Puppeteer booking tests for qamid.tmweb.ru",
+  "main": "index.js",
+  "scripts": {
+    "test": "cross-env PUPPETEER_EXECUTABLE_PATH=./chrome/win64-158.0.8127.91/chrome-win64/chrome.exe jest",
+    "cucumber": "cross-env PUPPETEER_EXECUTABLE_PATH=./chrome/win64-158.0.8127.91/chrome-win64/chrome.exe cucumber-js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@cucumber/cucumber": "^7.3.2",
+    "chai": "^4.3.4",
+    "jest": "^27.3.1",
+    "jest-puppeteer": "^6.0.0",
+    "puppeteer": "^13.3.2"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0"
+  }
+}
