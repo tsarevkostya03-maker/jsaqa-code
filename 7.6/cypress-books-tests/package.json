@@ -1,0 +1,14 @@
+{
+  "name": "cypress-books-tests",
+  "version": "1.0.0",
+  "description": "Cypress tests for books app",
+  "scripts": {
+    "cy:laptop:headed":   "cypress run --config-file cypress.config.laptop.js --headed --browser chrome",
+    "cy:laptop:headless": "cypress run --config-file cypress.config.laptop.js --browser chrome",
+    "cy:mobile:headed":   "cypress run --config-file cypress.config.mobile.js --headed --browser edge",
+    "cy:mobile:headless": "cypress run --config-file cypress.config.mobile.js --browser edge"
+  },
+  "devDependencies": {
+    "cypress": "^16.5.1"
+  }
+}
